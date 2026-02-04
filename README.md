@@ -64,7 +64,7 @@ Tout d'abord, installe les dépendances (avec `npm install` ou équivalent :wink
 Ensuite, tu peux exécuter les tests :
 
 ```sh
-npm run algo:test # cette commande exécute tous les tests
+cd . # cette commande exécute tous les tests
 
 npm run algo:test:1 # cette commande exécute des tests pour le premier algorithme uniquement
 npm run algo:test:2 # cette commande exécute des tests pour le deuxième algorithme uniquement
